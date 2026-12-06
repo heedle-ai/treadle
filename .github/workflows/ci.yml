@@ -33,6 +33,10 @@ jobs:
           path: draft
       - uses: actions/checkout@v4
         with:
+          repository: heedle-ai/sley
+          path: sley
+      - uses: actions/checkout@v4
+        with:
           repository: heedle-ai/warp
           path: warp
       - uses: actions/checkout@v4      # the tests run skills through loom

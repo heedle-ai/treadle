@@ -10,6 +10,7 @@ replace (
 	github.com/heedle-ai/pirn => ../pirn
 	github.com/heedle-ai/reed => ../reed
 	github.com/heedle-ai/shuttle => ../shuttle
+	github.com/heedle-ai/sley => ../sley
 	github.com/heedle-ai/warp => ../warp
 	github.com/heedle-ai/weft => ../weft
 )
@@ -51,6 +52,7 @@ require (
 	github.com/grpc-ecosystem/go-grpc-middleware/v2 v2.3.2 // indirect
 	github.com/grpc-ecosystem/grpc-gateway/v2 v2.22.0 // indirect
 	github.com/heedle-ai/reed v0.0.0 // indirect
+	github.com/heedle-ai/sley v0.0.0 // indirect
 	github.com/invopop/jsonschema v0.14.0 // indirect
 	github.com/moby/buildkit v0.10.6 // indirect
 	github.com/moby/sys/mountinfo v0.6.2 // indirect
